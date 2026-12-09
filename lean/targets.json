@@ -9,5 +9,33 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261209-003219-DA4D-AbdesselamComplexProjectiveCoefficientWiseGKS2",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $N\\ge 2$ and every finite lattice volume, the $\\mathbb{CP}^{N-1}$ model satisfies the coefficient-wise GKS 2 inequalities. More precisely, for every $m\\ge 0$, every matrix $V\\in\\mathbb N^{m\\times E}$ of interaction exponents, all $a,b\\in\\mathbb N^E$ and every $\\gamma\\in\\mathbb N^m$, prove the inequality below, where $(\\alpha V)_e=\\sum_{i=1}^m\\alpha_i V_{i,e}$ and $M$ is the free moment defined in the assumptions.\n\n$$\n\\sum_{\\substack{\\alpha,\\beta\\in\\mathbb N^m\\\\\\alpha+\\beta=\\gamma}}\n\\left(\\prod_{i=1}^m\\binom{\\gamma_i}{\\alpha_i}\\right)\n\\bigl[M(a+b+\\alpha V)M(\\beta V)-M(a+\\alpha V)M(b+\\beta V)\\bigr]\\ge 0.\n$$",
+          "title": "Abdesselam’s conjecture on the coefficient-wise Griffiths–Kelly–Sherman second inequality for the complex projective model",
+          "value": "Coefficient-wise positivity would imply the GKS 2 correlation inequalities at all nonnegative couplings for the model and give monotonicity of its monomial correlations with respect to those couplings."
+        },
+        "zh": {
+          "statement": "对每个整数 $N\\ge 2$ 和任意有限格点区域，$\\mathbb{CP}^{N-1}$ 模型满足逐系数 GKS 2 不等式。具体地，对任意 $m\\ge 0$、任意相互作用指数矩阵 $V\\in\\mathbb N^{m\\times E}$、任意 $a,b\\in\\mathbb N^E$ 以及任意 $\\gamma\\in\\mathbb N^m$，证明下式，其中 $(\\alpha V)_e=\\sum_{i=1}^m\\alpha_i V_{i,e}$，$M$ 是假设中定义的自由矩。\n\n$$\n\\sum_{\\substack{\\alpha,\\beta\\in\\mathbb N^m\\\\\\alpha+\\beta=\\gamma}}\n\\left(\\prod_{i=1}^m\\binom{\\gamma_i}{\\alpha_i}\\right)\n\\bigl[M(a+b+\\alpha V)M(\\beta V)-M(a+\\alpha V)M(b+\\beta V)\\bigr]\\ge 0.\n$$",
+          "title": "Abdesselam 关于复射影模型逐系数 Griffiths–Kelly–Sherman 第二不等式的猜想",
+          "value": "逐系数非负性将推出该模型在所有非负耦合下的 GKS 2 相关不等式，并给出单项式相关量对各耦合参数的单调性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Abdelmalek Abdesselam"
+        ],
+        "locator": "§1, Conjecture 1.1, CP^(N−1) clause (p. 5), with equation (1) on p. 4 and the model on pp. 3 and 8.",
+        "path": "README.md",
+        "prior_credit": "Abdelmalek Abdesselam formulated this clause of Conjecture 1.1 and defined the coefficient-wise inequalities in equation (1).",
+        "revision": "9397c050770be0cf9fb5028f4f87855396f4a5d2",
+        "sha256": "d8b6e3a8bfa5096d9315da63479f768d98b656bbec17c81653a70f9198df5789"
+      },
+      "state": "preparing",
+      "target_digest": "52aaec8e06a6617005165fd0c80bf9f5169a144a00b293630808cb1e5f6bb531"
+    }
+  }
 }
