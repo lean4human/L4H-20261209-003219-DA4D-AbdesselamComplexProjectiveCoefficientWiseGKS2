@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For every integer $N\\ge 2$ and every finite lattice volume, the $\\mathbb{CP}^{N-1}$ model satisfies the coefficient-wise GKS 2 inequalities.",
+      "id": "dimension-and-finite-volume",
+      "lean_fragment": "∀ (N : ℕ), 2 ≤ N → ∀ (p m : ℕ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "each with the $U(N)$-invariant Borel probability law on the unit sphere",
+      "id": "free-projective-spin-law",
+      "lean_fragment": "abdesselamCPSphereMeasure",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$O_e(z)=|\\langle z_i,z_j\\rangle|^2$",
+      "id": "pair-observables-and-free-moments",
+      "lean_fragment": "abdesselamCPMoment",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for every $m\\ge 0$, every matrix $V\\in\\mathbb N^{m\\times E}$ of interaction exponents, all $a,b\\in\\mathbb N^E$ and every $\\gamma\\in\\mathbb N^m$",
+      "id": "coupling-and-multiindices",
+      "lean_fragment": "V : Fin m → AbdesselamCPEdge p → ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\sum_{\\substack{\\alpha,\\beta\\in\\mathbb N^m\\\\\\alpha+\\beta=\\gamma}}\n\\left(\\prod_{i=1}^m\\binom{\\gamma_i}{\\alpha_i}\\right)\n\\bigl[M(a+b+\\alpha V)M(\\beta V)-M(a+\\alpha V)M(b+\\beta V)\\bigr]\\ge 0.",
+      "id": "coefficient-splittings-and-sign",
+      "lean_fragment": "0 ≤ ∑ α : ((i : Fin m) → Fin (γ i + 1))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-9397c050770be0cf9fb5028f4f87855396f4a5d2",
+  "reading": {
+    "en": {
+      "contribution": "The target asks for the nonnegative sum in equation (1) with the exact complex-projective free moments, for every integer N≥2 and every finite volume. Each term is defined using independent complex unit vectors and squared Hermitian overlaps.",
+      "credit": "Abdelmalek Abdesselam posed this clause of Conjecture 1.1 in 2022. The fixed version is arXiv:2207.07603v2, p. 5, with equation (1) on p. 4 and the model on pp. 3 and 8. https://arxiv.org/html/2207.07603v2#S1.Thmconjecture1",
+      "motivation": "Coefficient-wise inequalities for the free moments would imply the usual GKS 2 inequalities at every nonnegative coupling. Those inequalities give monotonicity of monomial correlations in each coupling.",
+      "statement": "For every integer $N\\ge 2$ and every finite lattice volume, the $\\mathbb{CP}^{N-1}$ model satisfies the coefficient-wise GKS 2 inequalities. More precisely, for every $m\\ge 0$, every matrix $V\\in\\mathbb N^{m\\times E}$ of interaction exponents, all $a,b\\in\\mathbb N^E$ and every $\\gamma\\in\\mathbb N^m$, prove the inequality below, where $(\\alpha V)_e=\\sum_{i=1}^m\\alpha_i V_{i,e}$ and $M$ is the free moment defined in the assumptions.\n\n$$\n\\sum_{\\substack{\\alpha,\\beta\\in\\mathbb N^m\\\\\\alpha+\\beta=\\gamma}}\n\\left(\\prod_{i=1}^m\\binom{\\gamma_i}{\\alpha_i}\\right)\n\\bigl[M(a+b+\\alpha V)M(\\beta V)-M(a+\\alpha V)M(b+\\beta V)\\bigr]\\ge 0.\n$$",
+      "title": "Abdesselam’s conjecture on the coefficient-wise Griffiths–Kelly–Sherman second inequality for the complex projective model"
+    },
+    "zh": {
+      "contribution": "目标保留式 (1) 的两个自由矩乘积及其二项式权重，覆盖每个整数 N≥2 和任意有限格点区域。自由矩来自独立复单位向量的 Hermitian 内积模平方。",
+      "credit": "Abdelmalek Abdesselam 于 2022 年提出猜想 1.1 的复射影模型分句。固定版本为 arXiv:2207.07603v2，猜想见第 5 页，式 (1) 见第 4 页，模型见第 3、8 页。https://arxiv.org/html/2207.07603v2#S1.Thmconjecture1",
+      "motivation": "自由矩的逐系数不等式将推出任意非负耦合下的 GKS 2 不等式，并给出单项式相关量对各耦合参数的单调性。",
+      "statement": "对每个整数 $N\\ge 2$ 和任意有限格点区域，$\\mathbb{CP}^{N-1}$ 模型满足逐系数 GKS 2 不等式。具体地，对任意 $m\\ge 0$、任意相互作用指数矩阵 $V\\in\\mathbb N^{m\\times E}$、任意 $a,b\\in\\mathbb N^E$ 以及任意 $\\gamma\\in\\mathbb N^m$，证明下式，其中 $(\\alpha V)_e=\\sum_{i=1}^m\\alpha_i V_{i,e}$，$M$ 是假设中定义的自由矩。\n\n$$\n\\sum_{\\substack{\\alpha,\\beta\\in\\mathbb N^m\\\\\\alpha+\\beta=\\gamma}}\n\\left(\\prod_{i=1}^m\\binom{\\gamma_i}{\\alpha_i}\\right)\n\\bigl[M(a+b+\\alpha V)M(\\beta V)-M(a+\\alpha V)M(b+\\beta V)\\bigr]\\ge 0.\n$$",
+      "title": "Abdesselam 关于复射影模型逐系数 Griffiths–Kelly–Sherman 第二不等式的猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-003219-DA4D-AbdesselamComplexProjectiveCoefficientWiseGKS2",
+  "review_scope": {
+    "boundary_cases": "N=2 is included. For p≤1 every moment is one. For m=0 the empty split yields the ordinary free-moment product inequality.",
+    "correspondence": {
+      "conclusion": "The coefficient for the normalized coupling monomial J^γ/γ! in the cleared GKS 2 inequality is nonnegative, as written in equation (1).",
+      "correspondence": "Each bounded α selects exactly one split and determines β=γ−α. The signs, exponents and binomial weights agree with equation (1).",
+      "definitions": "Finite lattice regions are relabeled by Fin p. The lifts to complex unit vectors use the unique U(N)-invariant probability. The squared Hermitian overlaps give the pair observables, and their monomials are integrated against the independent product law.",
+      "hypotheses": "Every integer N≥2, every finite volume, every m≥0, every natural exponent matrix V, all edge multiindices a,b and every coupling multiindex γ.",
+      "reviewer": "site-review-t5AMVhU5gkJ4B1bP8hAUnxAng9SJYwigQD4Tv8RqgmY",
+      "scope": "The reviewed clause is the integer-dimensional complex-projective model. The orthogonal clause, the possible real-dimensional continuation and the nonzero-padding problem in §4 are separate questions.",
+      "source_statement": "Abdelmalek Abdesselam, arXiv:2207.07603v2, Conjecture 1.1, the complex-projective clause, p. 5."
+    },
+    "dependencies": "The frozen Lean file compiled independently with Lean 4.35.0 and the pinned Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+    "domains": "Complex Euclidean unit spheres, finite sites, unordered distinct pairs and natural exponent multiindices. The integrated moments and the sum take real values.",
+    "nonvacuity": "For p=2 there is one edge with a nonconstant squared overlap, and each allowed dimension has a nonempty sphere.",
+    "preparer": "site-publication-9397c050770be0cf9fb5028f4f87855396f4a5d2",
+    "reviewer": "site-review-t5AMVhU5gkJ4B1bP8hAUnxAng9SJYwigQD4Tv8RqgmY",
+    "source_sha256": "d8b6e3a8bfa5096d9315da63479f768d98b656bbec17c81653a70f9198df5789",
+    "target_digest": "52aaec8e06a6617005165fd0c80bf9f5169a144a00b293630808cb1e5f6bb531"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Abdelmalek Abdesselam"
+    ],
+    "locator": "§1, Conjecture 1.1, CP^(N−1) clause (p. 5), with equation (1) on p. 4 and the model on pp. 3 and 8.",
+    "path": "README.md",
+    "prior_credit": "Abdelmalek Abdesselam formulated this clause of Conjecture 1.1 and defined the coefficient-wise inequalities in equation (1).",
+    "revision": "9397c050770be0cf9fb5028f4f87855396f4a5d2",
+    "sha256": "d8b6e3a8bfa5096d9315da63479f768d98b656bbec17c81653a70f9198df5789"
+  },
+  "source_digest": "d8b6e3a8bfa5096d9315da63479f768d98b656bbec17c81653a70f9198df5789",
+  "sources": {
+    "README.md": {
+      "sha256": "d8b6e3a8bfa5096d9315da63479f768d98b656bbec17c81653a70f9198df5789"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.MeasureTheory.Constructions.HaarToSphere\nimport Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace\nimport Mathlib.Analysis.Complex.Basic\nimport Mathlib.Data.Nat.Choose.Basic\n\nopen MeasureTheory\nopen scoped BigOperators InnerProductSpace\n\n/-- The unit sphere of complex Euclidean space, used as the lift of projective space. -/\nabbrev AbdesselamCPSpin (N : ℕ) := Metric.sphere (0 : EuclideanSpace ℂ (Fin N)) 1\n\n/-- One observable for each unordered pair of distinct sites. -/\nabbrev AbdesselamCPEdge (p : ℕ) := {e : Fin p × Fin p // e.1 < e.2}\n\n/-- Surface measure obtained from Euclidean volume by taking cones, normalized to mass one. -/\nnoncomputable def abdesselamCPSphereMeasure (N : ℕ) : Measure (AbdesselamCPSpin N) :=\n  let surface := (volume : Measure (EuclideanSpace ℂ (Fin N))).toSphere\n  (surface Set.univ)⁻¹ • surface\n\n/-- The free expectation of a monomial in the squared absolute inner products. -/\nnoncomputable def abdesselamCPMoment {p : ℕ} (N : ℕ)\n    (a : AbdesselamCPEdge p → ℕ) : ℝ :=\n  ∫ z : Fin p → AbdesselamCPSpin N,\n    ∏ e : AbdesselamCPEdge p,\n      (‖⟪(z e.1.1).val, (z e.1.2).val⟫_ℂ‖ ^ 2) ^ a e\n    ∂Measure.pi (fun _ : Fin p => abdesselamCPSphereMeasure N)\n\n/-- The row-vector product of a coupling multiindex and the interaction exponents. -/\ndef abdesselamCPCouplingPower {m p : ℕ} (V : Fin m → AbdesselamCPEdge p → ℕ)\n    (α : Fin m → ℕ) (e : AbdesselamCPEdge p) : ℕ :=\n  ∑ i : Fin m, α i * V i e\n\n/-- Abdesselam's Conjecture 1.1 for the complex projective model, equation (1). -/\ndef wishpool_target_prop : Prop :=\n  ∀ (N : ℕ), 2 ≤ N → ∀ (p m : ℕ)\n    (V : Fin m → AbdesselamCPEdge p → ℕ)\n    (a b : AbdesselamCPEdge p → ℕ) (γ : Fin m → ℕ),\n    0 ≤ ∑ α : ((i : Fin m) → Fin (γ i + 1)),\n      let αV := abdesselamCPCouplingPower V (fun i => (α i).val)\n      let βV := abdesselamCPCouplingPower V (fun i => γ i - (α i).val)\n      (∏ i : Fin m, (Nat.choose (γ i) (α i).val : ℝ)) *\n        (abdesselamCPMoment N (a + b + αV) * abdesselamCPMoment N βV -\n         abdesselamCPMoment N (a + αV) * abdesselamCPMoment N (b + βV))\n",
+    "state": "preparing",
+    "target_digest": "52aaec8e06a6617005165fd0c80bf9f5169a144a00b293630808cb1e5f6bb531"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "N=2 is included. Positive volume sizes are unrestricted. The empty volume gives one for every moment and zero for each summand.",
+      "clause": "dimension-and-finite-volume",
+      "conclusion": "The inequality is universal over dimensions and finite volumes.",
+      "definitions": "Relabel a finite lattice region by Fin p. Every unordered pair occurs exactly once in the strict-order edge subtype.",
+      "dependencies": "Fin and the strict inequality on Fin indices provide the site and edge indexing.",
+      "hypotheses": "There is no geometric restriction on the edges or on the finite number of sites.",
+      "nonvacuity": "For N=2 and p=2 the sphere and its single pair observable are present.",
+      "quantifiers": "Every integer N≥2 and every finite number p of sites.",
+      "scope_and_credit": "Abdelmalek Abdesselam, Conjecture 1.1, p. 5, and the model setup on pp. 2–3.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The dimension hypothesis ensures the sphere measure can be normalized. The empty product has total mass one.",
+      "clause": "free-projective-spin-law",
+      "conclusion": "Measure.pi gives independent spins with the product free law used in the paper.",
+      "definitions": "Normalize the unit sphere measure induced from radial cones of real Euclidean volume. A unitary map preserves the ball, radial cones and real volume. The compact transitive U(N) action has a unique invariant probability, obtained by pushing Haar probability along the orbit map.",
+      "dependencies": "Mathlib's Measure.toSphere_apply', Measure.toSphere_ne_zero and finite-measure instance justify the construction.",
+      "hypotheses": "For N≥2 the ambient Euclidean space has positive real dimension and the sphere measure has finite positive total mass.",
+      "nonvacuity": "The unit sphere contains a coordinate unit vector for each admissible N.",
+      "quantifiers": "Each site has the same one-spin law. The product runs over every site.",
+      "scope_and_credit": "Abdesselam defines the product law explicitly on p. 8 of arXiv:2207.07603v2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An exponent of zero contributes one, and the empty edge product also contributes one.",
+      "clause": "pair-observables-and-free-moments",
+      "conclusion": "The resulting real value is the free moment for the specified edge multiindex.",
+      "definitions": "The observable is the square of the complex Hermitian inner-product norm. It descends to projective spins because independent unit phases cancel in the norm. Its monomials are continuous and bounded on the compact configuration space.",
+      "dependencies": "Complex Euclidean space, the Hermitian inner product and Mathlib's Bochner integral implement this clause.",
+      "hypotheses": "The integral uses the free product law from the model setup.",
+      "nonvacuity": "On two sites the unique observable takes values in [0,1] and achieves both endpoints for admissible N.",
+      "quantifiers": "There is one exponent in ℕ per edge, and one spin per site.",
+      "scope_and_credit": "Abdesselam, model on pp. 3 and 8.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For m=0 the row product is the zero vector. Zero entries and rows are allowed.",
+      "clause": "coupling-and-multiindices",
+      "conclusion": "Every allowed coefficient is represented by the indexed families in the target.",
+      "definitions": "abdesselamCPCouplingPower computes αV by summing α_i V_i,e over i. Edge exponent addition is pointwise.",
+      "dependencies": "Finite sums over Fin m implement the matrix product at each edge.",
+      "hypotheses": "The matrix entries and all exponents are nonnegative integers.",
+      "nonvacuity": "Unit exponent rows and products of several pair observables are both available.",
+      "quantifiers": "Every m∈ℕ, every m-row matrix V of natural exponents, all edge exponents a,b and every γ∈ℕ^m.",
+      "scope_and_credit": "Abdesselam, p. 4, immediately before equation (1).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero γ_i gives the unique split (0,0) and binomial coefficient one. For m=0 there is one empty split with weight one.",
+      "clause": "coefficient-splittings-and-sign",
+      "conclusion": "The weighted sum of M(a+b+αV)M(βV)−M(a+αV)M(b+βV) is nonnegative.",
+      "definitions": "Fin (γ i+1) selects α_i from 0 through γ_i. The target defines β_i by γ_i−α_i and multiplies the binomial weights before summing the two free-moment products with their stated signs.",
+      "dependencies": "The finite function type and Nat.choose implement the bounded split and weight.",
+      "hypotheses": "The componentwise upper bound on α prevents underflow and gives exactly one β per α.",
+      "nonvacuity": "For one row with γ_1=2 there are three splits with weights 1, 2 and 1.",
+      "quantifiers": "For each fixed γ the sum runs over every natural pair α,β with α+β=γ.",
+      "scope_and_credit": "Abdesselam, equation (1), p. 4, used by Conjecture 1.1 on p. 5.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "eea865eb08d361029a3c24bc2ec4d75574aafc9aab6889e6d8add7d62c4c0f02",
+  "repository": "lean4human/L4H-20261209-003219-DA4D-AbdesselamComplexProjectiveCoefficientWiseGKS2",
+  "reviewer_operation": "site-review-t5AMVhU5gkJ4B1bP8hAUnxAng9SJYwigQD4Tv8RqgmY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The author, year, version, Conjecture 1.1 clause, equation (1) and model definitions were checked against the fixed PDF and HTML. The frozen manuscript and both published language versions match the original clause. The actual Lean target has the original publication digest. Its cone normalization gives the unique unitary-invariant probability, and the edge indexing, moments and componentwise coefficient sum reproduce equation (1). The source provides the connected-graph large-power asymptotic in Theorem 2.2 and determinantal substitute inequalities in Theorem 2.3. The full inequality for the original free moments is posed as a conjecture.",
+  "source_digest": "d8b6e3a8bfa5096d9315da63479f768d98b656bbec17c81653a70f9198df5789",
+  "target_id": "proposition"
+}
