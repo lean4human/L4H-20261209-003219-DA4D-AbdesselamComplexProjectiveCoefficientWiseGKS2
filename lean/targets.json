@@ -24,6 +24,30 @@
           "value": "逐系数非负性将推出该模型在所有非负耦合下的 GKS 2 相关不等式，并给出单项式相关量对各耦合参数的单调性。"
         }
       },
+      "review": {
+        "boundary_cases": "N=2 is included. For p≤1 every moment is one. For m=0 the empty split yields the ordinary free-moment product inequality.",
+        "correspondence": {
+          "conclusion": "The coefficient for the normalized coupling monomial J^γ/γ! in the cleared GKS 2 inequality is nonnegative, as written in equation (1).",
+          "correspondence": "Each bounded α selects exactly one split and determines β=γ−α. The signs, exponents and binomial weights agree with equation (1).",
+          "definitions": "Finite lattice regions are relabeled by Fin p. The lifts to complex unit vectors use the unique U(N)-invariant probability. The squared Hermitian overlaps give the pair observables, and their monomials are integrated against the independent product law.",
+          "hypotheses": "Every integer N≥2, every finite volume, every m≥0, every natural exponent matrix V, all edge multiindices a,b and every coupling multiindex γ.",
+          "reviewer": "site-review-t5AMVhU5gkJ4B1bP8hAUnxAng9SJYwigQD4Tv8RqgmY",
+          "scope": "The reviewed clause is the integer-dimensional complex-projective model. The orthogonal clause, the possible real-dimensional continuation and the nonzero-padding problem in §4 are separate questions.",
+          "source_statement": "Abdelmalek Abdesselam, arXiv:2207.07603v2, Conjecture 1.1, the complex-projective clause, p. 5."
+        },
+        "dependencies": "The frozen Lean file compiled independently with Lean 4.35.0 and the pinned Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+        "domains": "Complex Euclidean unit spheres, finite sites, unordered distinct pairs and natural exponent multiindices. The integrated moments and the sum take real values.",
+        "evidence": {
+          "audit_sha256": "bfa7003cc4eb05c000d8681a7d3ab85f35497ae60a62524974c6810cfa0f3581",
+          "owner_pull_request": 1,
+          "proposal_sha256": "eea865eb08d361029a3c24bc2ec4d75574aafc9aab6889e6d8add7d62c4c0f02"
+        },
+        "nonvacuity": "For p=2 there is one edge with a nonconstant squared overlap, and each allowed dimension has a nonempty sphere.",
+        "preparer": "site-publication-9397c050770be0cf9fb5028f4f87855396f4a5d2",
+        "reviewer": "site-review-t5AMVhU5gkJ4B1bP8hAUnxAng9SJYwigQD4Tv8RqgmY",
+        "source_sha256": "d8b6e3a8bfa5096d9315da63479f768d98b656bbec17c81653a70f9198df5789",
+        "target_digest": "52aaec8e06a6617005165fd0c80bf9f5169a144a00b293630808cb1e5f6bb531"
+      },
       "source": {
         "authors": [
           "Abdelmalek Abdesselam"
@@ -34,7 +58,7 @@
         "revision": "9397c050770be0cf9fb5028f4f87855396f4a5d2",
         "sha256": "d8b6e3a8bfa5096d9315da63479f768d98b656bbec17c81653a70f9198df5789"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "52aaec8e06a6617005165fd0c80bf9f5169a144a00b293630808cb1e5f6bb531"
     }
   }
